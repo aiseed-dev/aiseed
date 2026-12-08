@@ -1,3 +1,6 @@
+> **このリポジトリは廃止しました（2026-12）。後継は [aiseed-dev/seed](https://github.com/aiseed-dev/seed) です。**
+> ここにある物は記録として残しています。新しい作業と問い合わせは seed へどうぞ。
+
 # AIseed 🌱
 
 AIと共に成長するプラットフォーム
